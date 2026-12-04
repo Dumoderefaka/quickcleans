@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your student-friendly cleaning service with QuickCleans.">
+    <title>QuickCleans | Book Now</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="navbar">
+
+            <a href="index.html" class="logo">
+                Quick<span>Cleans</span>
+                <small>Student Cleaning Services</small>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                &#9776;
+            </button>
+
+            <nav id="navigation">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="book.html" class="nav-book active">Book Now</a>
+                <a href="about.html">About Us</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+
+            <p class="eyebrow">Your Fresh Start Awaits</p>
+
+            <h1>Book Your Cleaning</h1>
+
+            <p>
+                A cleaner space is just a few clicks away.
+                Complete the form below to request your cleaning.
+            </p>
+
+        </section>
+
+        <section class="container">
+
+            <div class="booking-container card">
+
+                <h2>Cleaning Request Form</h2>
+
+                <p>Fields marked with an asterisk (*) are required.</p>
+
+                <form method="post"
+                      action="https://webdevbasics.net/scripts/javajam8.php"
+                      id="booking-form">
+
+                    <h3>Personal Information</h3>
+
+                    <div class="grid-2">
+
+                        <div class="form-group">
+
+                            <label for="myName">Full Name *</label>
+
+                            <input type="text"
+                                   id="myName"
+                                   name="myName"
+                                   placeholder="Enter your full name"
+                                   required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="myEmail">Email Address *</label>
+
+                            <input type="email"
+                                   id="myEmail"
+                                   name="myEmail"
+                                   placeholder="Enter your email"
+                                   required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="phone">Phone Number</label>
+
+                            <input type="tel"
+                                   id="phone"
+                                   name="phone"
+                                   placeholder="Enter your phone number">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="college">College or University *</label>
+
+                            <input type="text"
+                                   id="college"
+                                   name="college"
+                                   placeholder="Enter your school"
+                                   required>
+
+                        </div>
+
+                    </div>
+
+                    <h3>Cleaning Details</h3>
+
+                    <div class="grid-2">
+
+                        <div class="form-group">
+
+                            <label for="service">Cleaning Service *</label>
+
+                            <select id="service" name="service" required>
+
+                                <option value="">Select a service</option>
+                                <option value="Standard Clean">
+                                    Standard Clean — $25
+                                </option>
+                                <option value="Deep Clean">
+                                    Deep Clean — $45
+                                </option>
+                                <option value="Move-In / Move-Out">
+                                    Move-In / Move-Out — $65
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="space">Type of Space *</label>
+
+                            <select id="space" name="space" required>
+
+                                <option value="">Select your space</option>
+                                <option value="Dorm Room">Dorm Room</option>
+                                <option value="Student Apartment">
+                                    Student Apartment
+                                </option>
+                                <option value="Shared Housing">
+                                    Shared Housing
+                                </option>
+                                <option value="Other">Other</option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="date">Preferred Date *</label>
+
+                            <input type="date"
+                                   id="date"
+                                   name="date"
+                                   required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="time">Preferred Time *</label>
+
+                            <input type="time"
+                                   id="time"
+                                   name="time"
+                                   required>
+
+                        </div>
+
+                    </div>
+
+                    <h3>Additional Services</h3>
+
+                    <fieldset class="booking-addons">
+
+                        <legend>Optional add-ons</legend>
+
+                        <label class="checkbox-option">
+                            <input type="checkbox"
+                                   name="laundry"
+                                   value="Yes">
+                            Laundry Assistance (+$10)
+                        </label>
+
+                        <label class="checkbox-option">
+                            <input type="checkbox"
+                                   name="refrigerator"
+                                   value="Yes">
+                            Refrigerator Cleaning (+$15)
+                        </label>
+
+                        <label class="checkbox-option">
+                            <input type="checkbox"
+                                   name="organization"
+                                   value="Yes">
+                            Organization Assistance (+$10)
+                        </label>
+
+                        <label class="checkbox-option">
+                            <input type="checkbox"
+                                   name="bathroom"
+                                   value="Yes">
+                            Bathroom Cleaning (+$15)
+                        </label>
+
+                    </fieldset>
+
+                    <div class="form-group">
+
+                        <label for="myComments">
+                            Special Requests or Comments
+                        </label>
+
+                        <textarea id="myComments"
+                                  name="myComments"
+                                  rows="5"
+                                  placeholder="Tell us anything we should know about your cleaning request."></textarea>
+
+                    </div>
+
+                    <div class="booking-notice">
+
+                        <h3>Before You Submit</h3>
+
+                        <p>
+                            This website is a student demonstration
+                            project. Submitting this form does not
+                            schedule an actual cleaning service.
+                            Please use sample information.
+                        </p>
+
+                    </div>
+
+                    <label class="checkbox-option consent">
+
+                        <input type="checkbox"
+                               name="agreement"
+                               value="Accepted"
+                               required>
+
+                        I understand that this is a demonstration
+                        cleaning request. *
+
+                    </label>
+
+                    <button type="submit" class="btn submit-btn">
+                        Submit Cleaning Request
+                    </button>
+
+                    <button type="reset" class="btn btn-outline">
+                        Clear Form
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <section class="benefits-section">
+
+            <div class="container">
+
+                <h2 class="section-title">How It Works</h2>
+
+                <div class="grid-3 text-center">
+
+                    <div class="card">
+                        <span class="step-number">1</span>
+                        <h3>Choose Your Service</h3>
+                        <p>Select the cleaning package that fits your needs.</p>
+                    </div>
+
+                    <div class="card">
+                        <span class="step-number">2</span>
+                        <h3>Pick Your Schedule</h3>
+                        <p>Choose a convenient date and time.</p>
+                    </div>
+
+                    <div class="card">
+                        <span class="step-number">3</span>
+                        <h3>Submit Your Request</h3>
+                        <p>Review your information and submit your booking.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <h3>QuickCleans</h3>
+                <p>Clean spaces. Better days.</p>
+                <p>Cleaning designed for student life.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="book.html">Book Now</a>
+                <a href="about.html">About Us</a>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <a href="mailto:hello@quickcleans.example">
+                    hello@quickcleans.example
+                </a>
+                <p>Serving college students.</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 QuickCleans. All rights reserved.</p>
+            <p>ITEC 231 Student Website Project</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

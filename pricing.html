@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Affordable cleaning prices and estimates for college students.">
+    <title>QuickCleans | Pricing</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="navbar">
+
+            <a href="index.html" class="logo">
+                Quick<span>Cleans</span>
+                <small>Student Cleaning Services</small>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                &#9776;
+            </button>
+
+            <nav id="navigation">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="pricing.html" class="active">Pricing</a>
+                <a href="book.html" class="nav-book">Book Now</a>
+                <a href="about.html">About Us</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Page Introduction -->
+
+        <section class="page-heading">
+
+            <p class="eyebrow">Affordable by Design</p>
+
+            <h1>Simple, Student-Friendly Pricing</h1>
+
+            <p>
+                A clean space should not break your budget.
+                Choose a package that works for you.
+            </p>
+
+        </section>
+
+        <!-- Pricing Table -->
+
+        <section class="container">
+
+            <h2 class="section-title">Our Cleaning Rates</h2>
+
+            <p class="section-description">
+                Straightforward pricing for your dorm room
+                or student apartment.
+            </p>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <caption>QuickCleans Service Pricing</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Service</th>
+                            <th scope="col">Starting Price</th>
+                            <th scope="col">Estimated Duration</th>
+                            <th scope="col">Best For</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <th scope="row">Standard Clean</th>
+                            <td class="price">$25</td>
+                            <td>45–60 minutes</td>
+                            <td>Regular room upkeep</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Deep Clean</th>
+                            <td class="price">$45</td>
+                            <td>1–2 hours</td>
+                            <td>Detailed cleaning</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Move-In / Move-Out</th>
+                            <td class="price">$65</td>
+                            <td>2–3 hours</td>
+                            <td>Moving and semester transitions</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p class="pricing-note">
+                *Prices are estimates and may vary depending on
+                room size, condition and additional services.
+            </p>
+
+        </section>
+
+        <!-- Add-ons and Calculator -->
+
+        <section class="pricing-section">
+
+            <div class="container grid-2">
+
+                <!-- Optional Add-ons -->
+
+                <div class="card">
+
+                    <p class="eyebrow">Customize Your Clean</p>
+
+                    <h2>Optional Add-ons</h2>
+
+                    <p>
+                        Need a little extra help?
+                        Personalize your cleaning package.
+                    </p>
+
+                    <div class="addon-item">
+                        <div>
+                            <h3>Laundry Assistance</h3>
+                            <p>Help with washing and folding clothes.</p>
+                        </div>
+                        <strong>+$10</strong>
+                    </div>
+
+                    <div class="addon-item">
+                        <div>
+                            <h3>Refrigerator Cleaning</h3>
+                            <p>Clean refrigerator shelves and surfaces.</p>
+                        </div>
+                        <strong>+$15</strong>
+                    </div>
+
+                    <div class="addon-item">
+                        <div>
+                            <h3>Organization Assistance</h3>
+                            <p>Help organizing your belongings.</p>
+                        </div>
+                        <strong>+$10</strong>
+                    </div>
+
+                    <div class="addon-item">
+                        <div>
+                            <h3>Bathroom Cleaning</h3>
+                            <p>Additional bathroom cleaning service.</p>
+                        </div>
+                        <strong>+$15</strong>
+                    </div>
+
+                </div>
+
+                <!-- Interactive Quote Calculator -->
+
+                <div class="card calculator">
+
+                    <p class="eyebrow">Plan Your Budget</p>
+
+                    <h2>Get an Instant Estimate</h2>
+
+                    <p>
+                        Select a cleaning package and any additional
+                        services to calculate your estimated total.
+                    </p>
+
+                    <label for="service-price">
+                        Choose a cleaning service:
+                    </label>
+
+                    <select id="service-price">
+
+                        <option value="25">
+                            Standard Clean — $25
+                        </option>
+
+                        <option value="45">
+                            Deep Clean — $45
+                        </option>
+
+                        <option value="65">
+                            Move-In / Move-Out — $65
+                        </option>
+
+                    </select>
+
+                    <fieldset>
+
+                        <legend>Choose your add-ons</legend>
+
+                        <label class="checkbox-option">
+                            <input type="checkbox"
+                                   class="addon"
+                                   value="10">
+                            Laundry Assistance (+$10)
+                        </label>
+
+                        <label class="checkbox-option">
+                            <input type="checkbox"
+                                   class="addon"
+                                   value="15">
+                            Refrigerator Cleaning (+$15)
+                        </label>
+
+                        <label class="checkbox-option">
+                            <input type="checkbox"
+                                   class="addon"
+                                   value="10">
+                            Organization Assistance (+$10)
+                        </label>
+
+                        <label class="checkbox-option">
+                            <input type="checkbox"
+                                   class="addon"
+                                   value="15">
+                            Bathroom Cleaning (+$15)
+                        </label>
+
+                    </fieldset>
+
+                    <div class="estimate-box">
+
+                        <p>Estimated Total</p>
+
+                        <output id="estimated-total"
+                                aria-live="polite">$25.00</output>
+
+                    </div>
+
+                    <a href="book.html" class="btn">
+                        Book Your Cleaning
+                    </a>
+
+                    <p class="pricing-note">
+                        This estimate is not a final invoice.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Frequently Asked Questions -->
+
+        <section class="container">
+
+            <h2 class="section-title">
+                Frequently Asked Questions
+            </h2>
+
+            <div class="faq-container">
+
+                <details>
+                    <summary>
+                        Do I need to provide cleaning supplies?
+                    </summary>
+
+                    <p>
+                        QuickCleans cleaners are expected to bring
+                        basic cleaning supplies. You may also request
+                        that specific products be used.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        Can I book a cleaning for my dorm room?
+                    </summary>
+
+                    <p>
+                        Yes! QuickCleans is designed specifically
+                        for college students living in dormitories
+                        and student apartments.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        How long does a cleaning take?
+                    </summary>
+
+                    <p>
+                        Cleaning times vary depending on the
+                        selected package, room size and condition.
+                        Standard cleaning typically takes about
+                        45 to 60 minutes.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        Can I customize my cleaning package?
+                    </summary>
+
+                    <p>
+                        Yes. You can select optional add-ons and
+                        include special requests when completing
+                        your booking form.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        Is the estimated price guaranteed?
+                    </summary>
+
+                    <p>
+                        The calculator provides an estimated price.
+                        Final pricing may depend on the condition
+                        of your space and additional requests.
+                    </p>
+                </details>
+
+            </div>
+
+        </section>
+
+        <!-- Call to Action -->
+
+        <section class="cta-section">
+
+            <div class="container text-center">
+
+                <h2>A Fresh Space at a Fair Price</h2>
+
+                <p>
+                    Affordable cleaning designed around student life.
+                </p>
+
+                <a href="book.html" class="btn">
+                    Book Now
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <h3>QuickCleans</h3>
+                <p>Clean spaces. Better days.</p>
+                <p>Cleaning designed for student life.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="book.html">Book Now</a>
+                <a href="about.html">About Us</a>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <a href="mailto:hello@quickcleans.example">
+                    hello@quickcleans.example
+                </a>
+                <p>Serving college students.</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 QuickCleans. All rights reserved.</p>
+            <p>ITEC 231 Student Website Project</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
